@@ -96,6 +96,7 @@ img {
 
 #complyButton {
     position: relative;
+    right: -10%;
     background: none;
     border: none;
 }
@@ -105,8 +106,7 @@ img {
     border: aliceblue;
 }
 
-.hidden,
-.invisible {
+.hidden {
     display: none;
 }
 
